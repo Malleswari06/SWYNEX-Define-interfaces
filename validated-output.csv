@@ -1,0 +1,25 @@
+sample_id,timestamp,sensor,value,threshold,unit,status,alert_state,validation_status,validation_message
+SAMPLE-0001,2026-01-01T08:00:00Z,voltage,42,60,V,open,NORMAL,PASS,Valid interface record
+SAMPLE-0002,2026-01-01T09:00:00Z,current,14,57,A,open,NORMAL,PASS,Valid interface record
+SAMPLE-0003,2026-01-01T10:00:00Z,temperature,71,56,°C,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0004,2026-01-01T11:00:00Z,voltage,87,48,V,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0005,2026-01-01T12:00:00Z,temperature,17,48,°C,closed,NORMAL,PASS,Valid interface record
+SAMPLE-0006,2026-01-01T13:00:00Z,temperature,25,57,°C,closed,NORMAL,PASS,Valid interface record
+SAMPLE-0007,2026-01-01T14:00:00Z,temperature,82,59,°C,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0008,2026-01-01T15:00:00Z,current,59,42,A,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0009,2026-01-01T16:00:00Z,voltage,73,50,V,closed,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0010,2026-01-01T17:00:00Z,current,22,40,A,closed,NORMAL,PASS,Valid interface record
+SAMPLE-0011,2026-01-01T18:00:00Z,voltage,36,51,V,open,NORMAL,PASS,Valid interface record
+SAMPLE-0012,2026-01-01T19:00:00Z,voltage,74,57,V,open,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0013,2026-01-01T20:00:00Z,current,9,57,A,open,NORMAL,PASS,Valid interface record
+SAMPLE-0014,2026-01-01T21:00:00Z,voltage,56,51,V,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0015,2026-01-01T22:00:00Z,temperature,73,40,°C,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0016,2026-01-01T23:00:00Z,voltage,19,54,V,pending,NORMAL,PASS,Valid interface record
+SAMPLE-0017,2026-01-02T00:00:00Z,temperature,6,41,°C,closed,NORMAL,PASS,Valid interface record
+SAMPLE-0018,2026-01-02T01:00:00Z,current,72,51,A,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0019,2026-01-02T02:00:00Z,temperature,54,53,°C,closed,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0020,2026-01-02T03:00:00Z,voltage,26,52,V,closed,NORMAL,PASS,Valid interface record
+SAMPLE-0021,2026-01-02T04:00:00Z,temperature,92,52,°C,open,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0022,2026-01-02T05:00:00Z,current,35,50,A,pending,NORMAL,PASS,Valid interface record
+SAMPLE-0023,2026-01-02T06:00:00Z,current,52,41,A,pending,ALERT_EXCEEDED,PASS,Valid interface record
+SAMPLE-0024,2026-01-02T07:00:00Z,temperature,85,52,°C,pending,ALERT_EXCEEDED,PASS,Valid interface record

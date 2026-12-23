@@ -1,0 +1,30 @@
+# Virtual Sensor Interface Specification
+**Project:** Sensor Monitor (Simulated)  
+**Data Classification:** Synthetic Practice Data  
+
+## 1. Overview
+This specification defines the standardized data interface, data types, physical measurement units, and validation constraints for the simulated embedded sensor monitoring system.
+
+## 2. Virtual Sensor Interface Schema
+
+| Field Name | Data Type | Format / Pattern | Required | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `sample_id` | `string` | `SAMPLE-XXXX` | Yes | Unique synthetic sample identifier (preserved as text). |
+| `timestamp` | `string` | ISO 8601 (`YYYY-MM-DDTHH:MM:SSZ`) | Yes | UTC timestamp when the sensor reading was captured. |
+| `sensor` | `string` (Enum) | `voltage` \| `current` \| `temperature` | Yes | Type of virtual sensor reporting telemetry. |
+| `value` | `float` / `integer` | Numeric (`>= 0` for V/A) | Yes | Measured sensor value in standardized SI units. |
+| `threshold` | `float` / `integer` | Numeric (`> 0`) | Yes | Upper operational limit for triggering threshold alerts. |
+| `status` | `string` (Enum) | `open` \| `pending` \| `closed` | Yes | Current alert/ticket state of the sensor event. |
+
+## 3. Sensor-Specific Units & Operational Constraints
+
+| Sensor Type (`sensor`) | Physical Quantity | Standardized Unit | Symbol | Valid Operating Range | Constraint Rule |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `voltage` | Electric Potential | Volts | `V` | `0.0 V` to `100.0 V` | `value >= 0` and `value <= 100` |
+| `current` | Electric Current | Amperes | `A` | `0.0 A` to `100.0 A` | `value >= 0` and `value <= 100` |
+| `temperature` | Thermal Temperature | Degrees Celsius | `°C` | `-40.0 °C` to `125.0 °C` | `value >= -40` and `value <= 125` |
+
+## 4. Threshold Evaluation Logic
+* **Normal State:** `value <= threshold`
+* **Threshold Exceeded (Alert):** `value > threshold`
+*

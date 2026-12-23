@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid interface record with unit V,Valid interface record,PASS,validation-evidence.png
+T02,Missing or empty input,Rejected with missing field error,Missing or empty field: value,PASS,validation-evidence.png
+T03,Constraint violation,Rejected for negative voltage (-15V),Constraint violation: -15.0V outside,PASS,validation-evidence.png
